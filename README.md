@@ -5,7 +5,7 @@
 Code, source-aware split manifests, and results for the paper:
 
 > **Multi-Protocol Re-Evaluation of TEM Virus Image Classification with Source-Aware Splits and Ensemble Learning**
-> Muhammad Haq Usmanuhaka. *Scientific Journal of Informatics (SJI)*, Universitas Negeri Semarang, 2026 (under review).
+> Muhammad Haq Usmanuhaka. Manuscript in preparation, 2026.
 
 **Links:** [Live demo](https://temvirusmultiprotocol.streamlit.app) · [Model weights (Release v1.0.0)](https://github.com/usmanuhaka/tem-virus-multiprotocol/releases/tag/v1.0.0) · [Dataset (Mendeley Data)](https://doi.org/10.17632/x4dwwfwtw3.3) · [Archive (Zenodo)](https://doi.org/10.5281/zenodo.20794278)
 
